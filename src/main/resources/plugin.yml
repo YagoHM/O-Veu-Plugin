@@ -1,0 +1,85 @@
+name: VeuPlugin
+version: 1.0
+main: com.player.veumort.Main
+api-version: "1.21"
+
+commands:
+  ruinareset:
+    description: Apaga e recria a Ruína
+    permission: minecraft.command.op
+
+  juramento:
+    description: Envia um convite de juramento para um jogador.
+    usage: /juramento <player> <tipo>
+    permission: minecraft.command.op
+
+  aceitarjuramento:
+    description: Aceita o convite de juramento pendente.
+    usage: /aceitarjuramento
+
+  verificarjuramento:
+    description: Verifica os juramentos ativos de um jogador.
+    usage: /verificarjuramento [player]
+
+  resetcooldown:
+    description: Zera cooldowns de skills de juramentos.
+    usage: /resetcooldown [player]
+    permission: minecraft.command.op
+
+  quebrarjuramento:
+    description: |
+      [Admin] Remove a mace jurada do player e entrega um "Juramento Quebrado".
+      O juramento fica livre para ser concedido a outro jogador.
+    usage: /quebrarjuramento <player> <tipo>
+    permission: minecraft.command.op
+
+  deserdarJuramentoTransitus:
+    description: Abre mão voluntariamente do Juramento da Travessia.
+    usage: /deserdarJuramentoTransitus
+
+  deserdarJuramentoRuinae:
+    description: Abre mão voluntariamente do Juramento da Ruína.
+    usage: /deserdarJuramentoRuinae
+
+  travessiadir:
+    description: Comando interno — escolhe direção da Travessia.
+    usage: /travessiadir <norte|sul|leste|oeste>
+
+  deserdarJuramentoTestis:
+    description: Abre mão voluntariamente do Juramento da Testemunha.
+    usage: /deserdarJuramentoTestis
+
+  veuanuncio:
+    description: Envia um anúncio [Véu] em roxo para todos os players com som.
+    usage: /veuanuncio <mensagem>
+    permission: minecraft.command.op
+
+  ruinabaus:
+    description: Reseta o loot de todos os baús carregados da Ruína.
+    usage: /ruinabaus
+    permission: minecraft.command.op
+
+  safezone:
+    description: Liga/desliga a zona segura do centro da Ruína.
+    usage: /safezone
+    permission: minecraft.command.op
+
+  ruinatirar:
+    description: Remove um player da Ruína e o teleporta pro overworld.
+    usage: /ruinatirar <player>
+    permission: minecraft.command.op
+
+  veudarCoracao:
+    description: Adiciona 1 coração a um player.
+    usage: /veudarCoracao <player>
+    permission: minecraft.command.op
+
+  veutiraCoracao:
+    description: Remove 1 coração de um player.
+    usage: /veutiraCoracao <player>
+    permission: minecraft.command.op
+
+  veuessencia:
+    description: Verifica a quantidade de essência (corações) de um player.
+    usage: /veuessencia <player>
+    permission: minecraft.command.op
