@@ -1,6 +1,8 @@
 O Véu Plugin
 O Véu é um server de SMP que utiliza este plugin que adiciona novas mecânicas e sistemas ligados à essência, morte e consequências no mundo. Ele introduz dimensões, itens, juramentos e eventos que respondem diretamente às ações dos jogadores.
 
+Feito para a Season 1 - Uso público
+
 O mundo nasceu em uma seed quebrada, com o Véu, representando o quebrado do mundo, a força que separa vida, morte e essência. Quando manipulado ou instabilizado, ele permite que novas entidades, dimensões e poderes surjam no mundo. O Quebrado é o limite do mapa, onde começa a Farlands (20k Blocos do Spawn), lá a área de instabilidade é enorme, afetando diretamente o Tecido do Véu.
 
 Features:
